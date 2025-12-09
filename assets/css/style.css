@@ -1,0 +1,26 @@
+img{
+    width: 200px;
+    height: 200px;
+}
+
+#projetCard{
+    display: flex;
+    justify-content: space-around;
+}
+
+
+
+h3{
+    text-transform: uppercase;
+    font-weight: bolder;
+}
+.carte-projet{
+    font-family: Arial, Helvetica, sans-serif;
+    align-items: center;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    border: 2px solid  rgb(93, 93, 93) ;
+    background-color: rgb(184, 184, 184);
+}
+
